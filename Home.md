@@ -8,13 +8,13 @@ Autumn 2019
 
 ## **1.0 Introduction**
 
-1.1 _Problem Situation._ Today's young adults are frequently becoming more active throughout the year, although they still lack knowledge about today's overall political environment. We are using our knowledge and data sets advocate for more credible knowledge to spike through social media's misinformation and technological propaganda. 
+1.1 _Problem Situation._ Today's young adults are frequently becoming more active throughout the year, although they still lack knowledge about today's overall political environment. We are using our knowledge and data sets to advocate for more credible knowledge to spike through social media's misinformation and technological propaganda. 
 
-1.2 _What is the problem_? There is a lack of political involvement within generations across the U.S. 
+1.2 _What is the problem_? There is a lack of political involvement within generations across the U.S. We are specifically considered about the involvement within our own demographic: young adults.
 
-1.3 _Why does it matter?_ The U.S is based off a democracy, but people aren’t involved and aren't making use of the ability to use democracy. 
+1.3 _Why does it matter?_ Although the United States is ruled by a democracy, political involvement is at a low. According to our observations, our generation is extremely competent at voicing their opinions; however, voting turnout is still low. People get mad at an election outcome, yet they never participate in said election in the first place.
 
-1.4 _How will it be addressed?_ We will address this problem by focusing on young adult voter population for the Democratic, Republican and other unrecognized parties, such as the libertarian party, Green party and the constitutional party.
+1.4 _How will it be addressed?_ We will address this problem by focusing on the young adult voter population for the Democratic, Republican, and smaller third parties. Our consensus will be based on a comparison of young adult voter turnout to the voter turnout of older age groups. We will also look at how young adult voter turnout has changed over time.
 
 ## **2.0 Research Questions**
 
@@ -33,7 +33,7 @@ Observations: 213
 
 [Data Set 2](https://www.census.gov/topics/public-sector/voting/data/tables.All.html):\
 Voting and Registration: Data Tables\
-Reported the characteristics of the voters for every year. It shows the race, income, and the education level of the voters that year. 
+This data set reported the characteristics of the voters for every year. It shows the race, income, and the education level of the voters in each respective year. 
 
 Attributes: 4
 
@@ -42,11 +42,11 @@ Observations: 31
 ## **4.0 Information Visualizations**
 
 ![_Figure 1._](https://civicyouth.org/wp-content/uploads/2018/11/historical_house_vote_choice_3.jpg)\
-The "Historical Vote Choice Among Youth (Ages 18-29), 1992-2018" displays both the growth in voting history with young adults throughout time, as well as the contrast between republican and democratic votes through the years. This visualization also shows the average percentage amount and the increase/decreasing rate for both democratic and republican parties.\
+The "Historical Vote Choice Among Youth (Ages 18-29), 1992-2018" displays the growth in voting history of young adults throughout history and the contrast between Republican and Democratic votes. The visualization also shows the average percentage of voter turnout and the change in party votes over time.\
 (_Source_: Frey)[1]
 
 ![_Figure 2._](https://i0.wp.com/www.brookings.edu/wp-content/uploads/2019/05/2019.05.01_metro_Frey_Voter-turnout-rates_Fig-02-final.png?w=768&crop=0%2C0px%2C100%2C9999px&ssl=1)\
-"United States voter turnout rates for attributes, 2014 and 2018" displays the differences of voter participation between different age ranges, in favor of the democratic part. This visualization focuses on the 2014 and 2016 House of Representatives general election, with a significant rise in young adults voting for the democratic candidates.\
+"United States voter turnout rates for attributes, 2014 and 2018" displays the differences of Democratic voter participation between different age ranges. This visualization focuses on the 2014 and 2016 House of Representatives general election, with a significant rise in young adults voting for the democratic candidates.\
 (_Source_: Brookings)[2]
 
 ## **5.0 Team Coordination**
