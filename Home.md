@@ -51,7 +51,7 @@ The "Historical Vote Choice Among Youth (Ages 18-29), 1992-2018" displays the gr
 
 ## **5.0 Team Coordination**
 (a)\
-We will be meeting Tuesday and Thursday at 7 P.M. for one hour at a time.
+We will be meeting Tuesdays and Thursdays at 7 P.M. for one hour at a time.
 
 (b)\
 Raveena Rao:\
