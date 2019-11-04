@@ -7,12 +7,12 @@ University of Washington\
 Autumn 2019
 
 ## **1.0 Introduction**
-1.1 _Problem Situation._ <Today's young adults are frequently becoming more active throughout the year, although they still lack knowledge about today's overall political environment. We are using our knowledge and data sets advocate for more credible knowledge to spike through social media's misinformation and technological propaganda. >\
-1.2 _What is the problem? <There is a lack of political involvement within generations across the U.S. >\
-1.3 _Why does it matter? <The U.S is based off a democracy, but people aren’t involved or the ability to use democracy.  >\
-1.4 _How will it be addressed?_<We will address this problem by focusing on young adult voter population for the Democratic, Republican and other unrecognized parties, such as the libertarian party, Green party and the constitutional party.  >
+1.1 _Problem Situation._ Today's young adults are frequently becoming more active throughout the year, although they still lack knowledge about today's overall political environment. We are using our knowledge and data sets advocate for more credible knowledge to spike through social media's misinformation and technological propaganda. 
+1.2 _What is the problem? There is a lack of political involvement within generations across the U.S. 
+1.3 _Why does it matter? The U.S is based off a democracy, but people aren’t involved or the ability to use democracy. 
+1.4 _How will it be addressed?We will address this problem by focusing on young adult voter population for the Democratic, Republican and other unrecognized parties, such as the libertarian party, Green party and the constitutional party.
 ## **2.0 Research Questions**
-How has misinformation or lack of information affected voting history?\ 
+How has misinformation or lack of information affected voting history?
 How has the proportion of young adult voters changed over time?
 ## **3.0 Possible Data Sets**
 [Data Set 1](https://www.census.gov/data/tables/time-series/demo/voting-and-registration/p20-583.html):\
