@@ -16,7 +16,7 @@ How has misinformation or lack of information affected voting history?\
 How has the proportion of young adult voters changed over time?
 ## **3.0 Possible Data Sets**
 ## **4.0 Information Visualizations**
-![hello](Users\Hunter\Documents\School\INFO\WashingtonVotingAges.jpg)
+![hello](\Users\Hunter\Documents\School\INFO\WashingtonVotingAges.jpg)
 ## **5.0 Team Coordination**
 ## **6.0 Questions for Teaching Team**
 What is the overall academic goal of this project?
