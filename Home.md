@@ -8,7 +8,7 @@ Autumn 2019
 
 ## **1.0 Introduction**
 
-1.1 _Problem Situation._ Today's young adults are frequently becoming more active, although they still lack knowledge about today's overall political environment. We will use our knowledge and data to advocate for more credible knowledge to take light over social media's misinformation and technological propaganda. 
+1.1 _Problem Situation._ Today's young adults are frequently becoming more active, although they still lack knowledge about today's overall political environment. We will use our knowledge and data to advocate for more credible knowledge to take light over social media's misinformation and technological propaganda. The direct stakeholders are the politicians and young adults, while the indirect stakeholders are the children and the other countries. The setting of the problem is the political atmosphere within the U.S. Some values and tensions that are in play are the liberal and conservative ideology. Some policy and ethic elements that exists within this situation are the U.S. laws and bills that are passed.
 
 1.2 _What is the problem_? There is a lack of political involvement within generations across the U.S. We are specifically considered about the involvement within our own demographic: young adults.
 
