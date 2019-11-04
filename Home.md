@@ -23,12 +23,12 @@ Observations: 213\
 [Data Set 2](<link here>):\
 <summary>\
 Attributes:\
-Observations:
+Observations:\
 ## **4.0 Information Visualizations**
 ![<Visualization 1 Name](<location>)\
 <Visualization Description>\
 ![<Visualization 2 Name](<location>)\
-<Visualization Description>
+<Visualization Description>\
 ## **5.0 Team Coordination**
 Raveena Rao:\
 Goal -\
@@ -38,10 +38,10 @@ Goal -\
 Role -\
 Hunter Wade:\
 Goal - Use my knowledge in INFO 201 in a real-world example\
-Role - Format documents and data
+Role - Format documents and data\
 ## **6.0 Questions for Teaching Team**
-What is the overall academic goal of this project?
+What is the overall academic goal of this project?\
 ## **7.0 References**
 <Visualization 1 Source>\
-<Visualization 2 Source>
+<Visualization 2 Source>\
 
