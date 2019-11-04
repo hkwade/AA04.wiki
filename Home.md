@@ -25,17 +25,17 @@ summary\
 Attributes:\
 Observations:
 ## **4.0 Information Visualizations**
-![Visualization 1 Name](location)\
-Visualization Description\
-![Visualization 2 Name](location)\
-Visualization Description
+![United States voter turnout rates for attributes, 2014 and 2018 (Figure two)](https://www.brookings.edu/research/2018-voter-turnout-rose-dramatically-for-groups-favoring-democrats-census-confirms/)\
+"United States voter turnout rates for attributes, 2014 and 2018" displays the differences of voter participation between different age ranges, in favor of the democratic part. This visualization focuses on the 2014 and 2016 House of Representatives general election, with a significant rise in young adults voting for the democratic candidates. \
+!["Historical Vote Choice Among Youth (Ages 18-29), 1992-2018](https://civicyouth.org/wp-content/uploads/2018/11/historical_house_vote_choice_3.jpg\
+The "Historical Vote Choice Among Youth (Ages 18-29), 1992-2018" displays both the growth in voting history with young adults throughout time, as well as the contrast between republican and democratic votes through the years. This visualization also shows the average percentage amount and the increase/decreasing rate for both democratic and republican parties. 
 ## **5.0 Team Coordination**
 Raveena Rao:\
 Goal -\
 Role -\
 Precious Stowers:\
-Goal -\
-Role -\
+Goal - Display credible and accurate information for the knowledge and use of the general public 
+Role - Filter data sets and visualizations in R 
 Hunter Wade:\
 Goal - Use my knowledge in INFO 201 in a real-world example\
 Role - Format documents and data
