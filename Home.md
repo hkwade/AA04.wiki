@@ -8,11 +8,11 @@ Autumn 2019
 
 ## **1.0 Introduction**
 
-1.1 _Problem Situation._ Today's young adults are frequently becoming more active throughout the year, although they still lack knowledge about today's overall political environment. We are using our knowledge and data sets to advocate for more credible knowledge to spike through social media's misinformation and technological propaganda. 
+1.1 _Problem Situation._ Today's young adults are frequently becoming more active, although they still lack knowledge about today's overall political environment. We will use our knowledge and data to advocate for more credible knowledge to take light over social media's misinformation and technological propaganda. 
 
 1.2 _What is the problem_? There is a lack of political involvement within generations across the U.S. We are specifically considered about the involvement within our own demographic: young adults.
 
-1.3 _Why does it matter?_ Although the United States is ruled by a democracy, political involvement is at a low. According to our observations, our generation is extremely competent at voicing their opinions; however, voting turnout is still low. People get mad at an election outcome, yet they never participate in said election in the first place.
+1.3 _Why does it matter?_ Although the United States is ruled by a democracy, political involvement is at a low. According to our observations, our generation is extremely competent at voicing their opinions; however, voter turnout is still low. People show discontent with an election outcome, yet they never participate in the election in the first place.
 
 1.4 _How will it be addressed?_ We will address this problem by focusing on the young adult voter population for the Democratic, Republican, and smaller third parties. Our consensus will be based on a comparison of young adult voter turnout to the voter turnout of older age groups. We will also look at how young adult voter turnout has changed over time.
 
