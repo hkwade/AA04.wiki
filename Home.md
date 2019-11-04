@@ -20,8 +20,8 @@ Reported Voting and Registration, by Sex and Single Years of Age: November 2018\
 The data set is split into sex and age. For each age of each sex, it shows the total number of citizens, the registration turnout, and the voter turnout for the presidential election of 2018.\
 Attributes: 12\
 Observations: 213\
-[Data Set 2](<link here>):\
-<summary>\
+[Data Set 2](link here):\
+summary\
 Attributes:\
 Observations:\
 ## **4.0 Information Visualizations**
