@@ -7,11 +7,14 @@ University of Washington\
 Autumn 2019
 
 ## **1.0 Introduction**
+
 1.1 _Problem Situation._ Today's young adults are frequently becoming more active throughout the year, although they still lack knowledge about today's overall political environment. We are using our knowledge and data sets advocate for more credible knowledge to spike through social media's misinformation and technological propaganda. 
 
-1.2 _What is the problem? There is a lack of political involvement within generations across the U.S. 
+1.2 _What is the problem? 
+There is a lack of political involvement within generations across the U.S. 
 
-1.3 _Why does it matter? The U.S is based off a democracy, but people aren’t involved or the ability to use democracy. 
+1.3 _Why does it matter? 
+The U.S is based off a democracy, but people aren’t involved or the ability to use democracy. 
 
 1.4 _How will it be addressed?We will address this problem by focusing on young adult voter population for the Democratic, Republican and other unrecognized parties, such as the libertarian party, Green party and the constitutional party.
 
@@ -58,7 +61,10 @@ Goal - Use my knowledge in INFO 201 in a real-world example\
 Role - Format documents and data
 
 ## **6.0 Questions for Teaching Team**
-What is the overall academic goal of this project? <How can we add this to our portfolio? >\
+
+What is the overall academic goal of this project? 
+
+How can we add this to our portfolio? 
 
 ## **7.0 References**
 
