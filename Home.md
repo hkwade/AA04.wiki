@@ -27,14 +27,14 @@ How do the voting statistics for Washington state compare to the voting statisti
 ## **3.0 Data Sets**
 
 [Registered Voters by Age Group and Legislative District (Washington)](https://www.sos.wa.gov/elections/research/age-demographics.aspx):\
-This data set was created by the office of the Secretary of State of Washington. It was created to inform the public on the number of registered voters by age group and district. We accessed the data set on the Washington Secretary of State website. An "observation" is represented by a state district and the "variables" are the age groups. This would be considered a data sub-set because it summarizes the total number of registered voters by age and district instead of listing each voter separately. The data set only includes people that have registered to vote.
+This data set was created by the office of the Secretary of State of Washington. It was created to inform the public on the number of registered voters by age group and district. We accessed the data set on the Washington Secretary of State website. An "observation" is represented by a state district and the "variables" are the age groups. This would be considered a data sub-set because it summarizes the total number of registered voters by age and district instead of listing each voter separately. The data set only includes people that have registered to vote. [1]
 
 [Reported Voting and Registration by Race, Hispanic Origin, Sex and Age Groups: November 1964 to 2018](https://www.census.gov/data/tables/time-series/demo/voting-and-registration/voting-historical-time-series.html):\
 This data set was created by the United States Census Bureau. It was created to show the 
-number of people who voted and who registered by race, age, and sex. We accessed the data set on the census website. An "observation" is represented by a federal election year. The "variables" are the age group, each race, and each sex. There are about 300 observations in the data set. This is a summarized data table because it shows the total number of people in each category instead of each separate person. The data set only includes the total voting-age population.
+percent of people who voted and who registered by race, age, and sex. We accessed the data set on the census website. An "observation" is represented by a federal election year. The "variables" are the age group, each race, and each sex. There are about 300 observations in the data set. This is a summarized data table because it shows the total number of people in each category instead of each separate person. The data set only includes the total voting-age population. [2]
 
 [1980-2014 November General Election](https://www.census.gov/topics/public-sector/voting/data/tables.All.html):\
-This data set was created by the University of Florida Department of Political Science. It was created to show the percentage of eligible people who voted for every state in every general election year from 1980-2014. We accessed the data set on Ballotpedia. An "observation" is represented by an election year. There are about 935 observations (each year is observed multiple times). The "variables" are the percent who voted who were eligible, the total eligible population, and a breakdown of the total population. The data set accounts for all people that are of the voting age.
+This data set was created by the University of Florida Department of Political Science. It was created to show the percentage of eligible people who voted for every state in every general election year from 1980-2014. We accessed the data set on Ballotpedia. An "observation" is represented by an election year. There are about 935 observations (each year is observed multiple times). The "variables" are the percent who voted who were eligible, the total eligible population, and a breakdown of the total population. The data set accounts for all people that are of the voting age. [3]
 
 ## **4.0 Information Visualizations**
 
@@ -49,9 +49,7 @@ Our second visualization shows the voting statistics for Washington State compar
 
 ## **6.0 Conclusion**
 
-What is the overall academic goal of this project? 
-
-How can we add this to our portfolio? 
+The strengths of our project include teamwork, communication, and real-world problem solving. For instance, we feel that we chose a topic that can make a true difference, considering the fact that a lot of young adults lack political education. However, some weaknesses include the data sets we chose to work with and the questions we are trying to answer. We've learned that we should look at data sets before formulating questions. By looking at data sets beforehand, we can analyze and become curious about the data to form questions. We hope that in the future, someone can use what we found to motivate young adults and/or Washingtonians to vote more or keep doing a good job.
 
 ## **Acknowledgements**
 
@@ -59,13 +57,49 @@ We would like to thank Professor David Hendry for teaching us the material neede
 
 ## **References**
 
+[1] https://www.sos.wa.gov/elections/research/age-demographics.aspx
+
+[2] https://www2.census.gov/programs-surveys/cps/tables/time-series/voting-historical-time-series/a1.xlsx
+
+[3] https://docs.google.com/spreadsheets/d/1or-N33CpOZYQ1UfZo0h8yGPSyz0Db-xjmZOXg3VJi-Q/edit#gid=1670431880
+
 ## **Appendix 1: Data Dictionary**
+
+[1]\
+Legislative District - The district the person lives in (integer, area)\
+17-24 - People who voted that are 17-24 years old (integer, number of people)\
+25-34 - People who voted that are 25-34 years old (integer, number of people)\
+35-44 - People who voted that are 35-44 years old (integer, number of people)\
+45-54 - People who voted that are 45-54 years old (integer, number of people)\
+55-64 - People who voted that are 55-64 years old (integer, number of people)\
+65 and over - People who voted are 65 years old and older (integer, number of people)\
+Unknown - People whose ages are unknown (integer, number of people)\
+Total - Total people of all age groups (integer, number of people)
+
+[2]\
+Year - Year of election (integer, year)\
+Total Voting-age Population - People who are of voting-age (integer, number of people in thousands)\
+Total percent - People that voted (double, percentage)*\
+White - People who voted that are White (double, percentage)*\
+White non-Hispanic - People who voted that are White and not Hispanic (double, percentage)*\
+Black - People who voted that are Black (double, percentage)*\
+Asian - People who voted that are Asian (double, percentage)*\
+Hispanic (of any race) - People who voted that are Hispanic (double, percentage)*\
+*These variables are split into two other variables\
+* Total Population - Percent of total race population (double, percentage)
+* Citizen Population - Percent of citizen race population (double, percentage)
+
+Total Population - Percent of total population that voted (double, percentage)
+* Male - Percent of male population (double, percentage)
+* Female - Percent of female population (double, percentage)
 
 ## **Appendix 2: Reflections**
 
 Raveena Rao -\
+I was satisfied with my learning in this project because I was exposed to data visualizations that relate to UI/UX design. I also learned how to properly use Shiny and I'm excited to add this piece of work to my portfolio. My goal was to build my skill set as a designer, and I have already reached my goal two-fold. 
 
 Precious Stowers -\
+I learned how to filter and clean up data frames with R. 
 
 Hunter Wade -\
 
