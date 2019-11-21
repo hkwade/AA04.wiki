@@ -36,6 +36,8 @@ percent of people who voted and who registered by race, age, and sex. We accesse
 [1980-2014 November General Election](https://www.census.gov/topics/public-sector/voting/data/tables.All.html):\
 This data set was created by the University of Florida Department of Political Science. It was created to show the percentage of eligible people who voted for every state in every general election year from 1980-2014. We accessed the data set on Ballotpedia. An "observation" is represented by an election year. There are about 935 observations (each year is observed multiple times). The "variables" are the percent who voted who were eligible, the total eligible population, and a breakdown of the total population. The data set accounts for all people that are of the voting age. [3]
 
+**__SEE APPENDIX 1: DATA DICTIONARY__**
+
 ## **4.0 Information Visualizations**
 
 Visualization 1:\
@@ -123,6 +125,7 @@ Precious Stowers -\
 I learned how to filter and clean up data frames with R. 
 
 Hunter Wade -\
+From our project I mostly became familiar with writing in Markdown. I also learned how to outline a Shiny app. I've felt most satisfied with this project after we've spent hours working on code, and we finally get to see the exact output we wanted. It means that all of our hard work actually paid off. I found working with the UI/server to be the most frustrating because I didn't completely understand how to work with it at first. In the future, I would have started working on the Shiny app earlier to ensure that we could overcome our challenges before the assignment due date. I didn't work on the physical code as much as my team members, so I didn't grow as a coder much during the project. I love to code, but I'm not a big fan of data visualization, so I focused my efforts on outlining the Shiny app and doing the technical reports. I think I've flourished as a thinker and innovator when it comes to problem solving.
 
 ## **Appendix 3: Use of Envisioning Cards**
 
