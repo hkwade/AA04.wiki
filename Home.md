@@ -38,13 +38,11 @@ This data set was created by the University of Florida Department of Political S
 
 ## **4.0 Information Visualizations**
 
-![_Figure 1._](https://civicyouth.org/wp-content/uploads/2018/11/historical_house_vote_choice_3.jpg)\
-The "Historical Vote Choice Among Youth (Ages 18-29), 1992-2018" displays the growth in voting history of young adults throughout history and the contrast between Republican and Democratic votes. The visualization also shows the average percentage of voter turnout and the change in party votes over time.\
-(_Source_: Frey)[1]
+Visualization 1:\
+Our first visualization shows the voting statistics for Washington State. It specifically addresses how many people voted in Washington state. The visualization is a bar graph that shows the number of people that voted in each district, depending on the age range selected.
 
-![_Figure 2._](https://i0.wp.com/www.brookings.edu/wp-content/uploads/2019/05/2019.05.01_metro_Frey_Voter-turnout-rates_Fig-02-final.png?w=768&crop=0%2C0px%2C100%2C9999px&ssl=1)\
-"United States voter turnout rates for attributes, 2014 and 2018" displays the differences of Democratic voter participation between different age ranges. This visualization focuses on the 2014 and 2016 House of Representatives general election, with a significant rise in young adults voting for the democratic candidates.\
-(_Source_: Brookings)[2]
+Visualization 2:\ 
+Our second visualization shows the voting statistics for Washington State compared to those of the United States. It's a bar graph that shows the voter turnout for Washington and the average voter turnout in the United States every two years from 1980 to 2014.
 
 ## **5.0 Technical Description of Shiny Application**
 
