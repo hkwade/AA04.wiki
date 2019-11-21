@@ -41,7 +41,7 @@ This data set was created by the University of Florida Department of Political S
 Visualization 1:\
 Our first visualization shows the voting statistics for Washington State. It specifically addresses how many people voted in Washington state. The visualization is a bar graph that shows the number of people that voted in each district, depending on the age range selected.
 
-Visualization 2:\ 
+Visualization 2:\
 Our second visualization shows the voting statistics for Washington State compared to those of the United States. It's a bar graph that shows the voter turnout for Washington and the average voter turnout in the United States every two years from 1980 to 2014.
 
 ## **5.0 Technical Description of Shiny Application**
