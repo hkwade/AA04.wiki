@@ -79,13 +79,13 @@ Total - Total people of all age groups (integer, number of people)
 [2]\
 Year - Year of election (integer, year)\
 Total Voting-age Population - People who are of voting-age (integer, number of people in thousands)\
-Total percent - People that voted (double, percentage)*\
-White - People who voted that are White (double, percentage)*\
-White non-Hispanic - People who voted that are White and not Hispanic (double, percentage)*\
-Black - People who voted that are Black (double, percentage)*\
-Asian - People who voted that are Asian (double, percentage)*\
-Hispanic (of any race) - People who voted that are Hispanic (double, percentage)*\
-*These variables are split into two other variables\
+Total percent - People that voted (double, percentage)\
+White - People who voted that are White (double, percentage)\
+White non-Hispanic - People who voted that are White and not Hispanic (double, percentage)\
+Black - People who voted that are Black (double, percentage)\
+Asian - People who voted that are Asian (double, percentage)\
+Hispanic (of any race) - People who voted that are Hispanic (double, percentage)\
+The race variables are split into two other variables
 * Total Population - Percent of total race population (double, percentage)
 * Citizen Population - Percent of citizen race population (double, percentage)
 
