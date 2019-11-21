@@ -18,9 +18,9 @@ Autumn 2019
 
 ## **2.0 Research Questions**
 
-What are the voting statistics for Washington state?\
-* Percent voted by age\
-* Percent registered by age\
+What are the voting statistics for Washington state?
+* Percent voted by age
+* Percent registered by age
 How do the voting statistics for Washington state compare to the voting statistics for the United States as a whole?
 
 ## **3.0 Data Sets**
