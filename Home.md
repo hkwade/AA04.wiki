@@ -18,26 +18,22 @@ Autumn 2019
 
 ## **2.0 Research Questions**
 
-How has misinformation or lack of information affected voting history?\
-How has the proportion of young adult voters changed over time?
+What are the voting statistics for Washington state?\
+* Percent voted by age\
+* Percent registered by age\
+How do the voting statistics for Washington state compare to the voting statistics for the United States as a whole?
 
-## **3.0 Possible Data Sets**
+## **3.0 Data Sets**
 
-[Data Set 1](https://www.census.gov/data/tables/time-series/demo/voting-and-registration/p20-583.html):\
-Reported Voting and Registration, by Sex and Single Years of Age: November 2018\
-The data set is split into sex and age. For each age of each sex, it shows the total number of citizens, the registration turnout, and the voter turnout for the presidential election of 2018.
+[Registered Voters by Age Group and Legislative District (Washington)](https://www.sos.wa.gov/elections/research/age-demographics.aspx):\
+This data set was created by the office of the Secretary of State of Washington. It was created to inform the public on the number of registered voters by age group and district. We accessed the data set on the Washington Secretary of State website. An "observation" is represented by a state district and the "variables" are the age groups. This would be considered a data sub-set because it summarizes the total number of registered voters by age and district instead of listing each voter separately. The data set only includes people that have registered to vote.
 
-Attributes: 12
+[Reported Voting and Registration by Race, Hispanic Origin, Sex and Age Groups: November 1964 to 2018](https://www.census.gov/data/tables/time-series/demo/voting-and-registration/voting-historical-time-series.html):\
+This data set was created by the United States Census Bureau. It was created to show the 
+number of people who voted and who registered by race, age, and sex. We accessed the data set on the census website. An "observation" is represented by a federal election year. The "variables" are the age group, each race, and each sex. There are about 300 observations in the data set. This is a summarized data table because it shows the total number of people in each category instead of each separate person. The data set only includes the total voting-age population.
 
-Observations: 213
-
-[Data Set 2](https://www.census.gov/topics/public-sector/voting/data/tables.All.html):\
-Voting and Registration: Data Tables\
-This data set reported the characteristics of the voters for every year. It shows the race, income, and the education level of the voters in each respective year. 
-
-Attributes: 4
-
-Observations: 31
+[1980-2014 November General Election](https://www.census.gov/topics/public-sector/voting/data/tables.All.html):\
+This data set was created by the University of Florida Department of Political Science. It was created to show the percentage of eligible people who voted for every state in every general election year from 1980-2014. We accessed the data set on Ballotpedia. An "observation" is represented by an election year. There are about 935 observations (each year is observed multiple times). The "variables" are the percent who voted who were eligible, the total eligible population, and a breakdown of the total population. The data set accounts for all people that are of the voting age.
 
 ## **4.0 Information Visualizations**
 
@@ -49,38 +45,30 @@ The "Historical Vote Choice Among Youth (Ages 18-29), 1992-2018" displays the gr
 "United States voter turnout rates for attributes, 2014 and 2018" displays the differences of Democratic voter participation between different age ranges. This visualization focuses on the 2014 and 2016 House of Representatives general election, with a significant rise in young adults voting for the democratic candidates.\
 (_Source_: Brookings)[2]
 
-## **5.0 Team Coordination**
-(a)\
-We will be meeting Tuesdays and Thursdays at 7 P.M. for one hour at a time.
+## **5.0 Technical Description of Shiny Application**
 
-(b)\
-Raveena Rao:\
-Goal - To be able to use R to work with data, as well as learning proper formatting techniques.\
-Role - Data visualization 
 
-Precious Stowers:\
-Goal - Display credible and accurate information for the knowledge and use of the general public\
-Role - Filter data sets and visualizations in R 
-
-Hunter Wade:\
-Goal - Use my knowledge from INFO 201 in a real-world example\
-Role - Format documents and data
-
-(c)\
-We will communicate weekly via text and in person before class.
-
-(d)\
-We will give each other feedback after every assignment. After receiving feedback, we will adjust roles for the next assignment appropriately.
-
-## **6.0 Questions for Teaching Team**
+## **6.0 Conclusion**
 
 What is the overall academic goal of this project? 
 
 How can we add this to our portfolio? 
 
-## **7.0 References**
+## **Acknowledgements**
 
-[1] Frey, William H. “2018 Voter Turnout Rose Dramatically for Groups Favoring Democrats, Census Confirms.” Brookings, Brookings, 2 May 2019, www.brookings.edu/research/2018-voter-turnout-rose-dramatically-for-groups-favoring-democrats-census-confirms/.
+We would like to thank Professor David Hendry for teaching us the material needed to complete this project.
 
-[2] https://civicyouth.org/wp-content/uploads/2018/11/historical_house_vote_choice_3.jpg
+## **References**
+
+## **Appendix 1: Data Dictionary**
+
+## **Appendix 2: Reflections**
+
+Raveena Rao -\
+
+Precious Stowers -\
+
+Hunter Wade -\
+
+## **Appendix 3: Use of Envisioning Cards**
 
