@@ -65,6 +65,8 @@ We would like to thank Professor David Hendry for teaching us the material neede
 
 ## **Appendix 1: Data Dictionary**
 
+Variable Name - Description (Data Type, Measurement Type)
+
 [1]\
 Legislative District - The district the person lives in (integer, area)\
 17-24 - People who voted that are 17-24 years old (integer, number of people)\
@@ -85,13 +87,32 @@ White non-Hispanic - People who voted that are White and not Hispanic (double, p
 Black - People who voted that are Black (double, percentage)\
 Asian - People who voted that are Asian (double, percentage)\
 Hispanic (of any race) - People who voted that are Hispanic (double, percentage)\
-The race variables are split into two other variables
+The race variables are split into two other variables:
 * Total Population - Percent of total race population (double, percentage)
 * Citizen Population - Percent of citizen race population (double, percentage)
 
 Total Population - Percent of total population that voted (double, percentage)
 * Male - Percent of male population (double, percentage)
 * Female - Percent of female population (double, percentage)
+
+[3]\
+Year - Year of election (integer, year)\
+ICPSR State Code - The state ID (integer, ID)\
+Alphanumeric State Code - Place of state alphabetically (integer, placement)\
+State - The name of the state (string, name)\
+VEP Total Ballots Counted - Percent of voter eligible ballots counted (double, percent)\
+VEP Highest Office - Percent of eligible voters that voted for the highest office (double, percent)\
+VAP Highest Office - Percent of voting age population that voted for the highest office (double, percent)\
+Total Ballots Counted - Number of ballots counted (integer, number of ballots)\
+Highest Office - Number of people that voted for the highest office (integer, number of people)\
+VEP - People eligible to vote (integer, number of people)\
+VAP - People of age to vote (integer, number of people)\
+%Non-citizen - People who are not citizens (double, percent)\
+Prison - People in prison (integer, number of people)\
+Probation - People on probation (integer, number of people)\
+Parole - People on parole (integer, number of people)\
+Total Ineligible Felon - Total people that can't vote because of crime (integer, number of people)\
+Overseas Eligible - Total people who can't vote due to being overseas (integer, number of people)
 
 ## **Appendix 2: Reflections**
 
