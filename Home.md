@@ -36,7 +36,7 @@ percent of people who voted and who registered by race, age, and sex. We accesse
 [1980-2014 November General Election](https://www.census.gov/topics/public-sector/voting/data/tables.All.html):\
 This data set was created by the University of Florida Department of Political Science. It was created to show the percentage of eligible people who voted for every state in every general election year from 1980-2014. We accessed the data set on Ballotpedia. An "observation" is represented by an election year. There are about 935 observations (each year is observed multiple times). The "variables" are the percent who voted who were eligible, the total eligible population, and a breakdown of the total population. The data set accounts for all people that are of the voting age. [3]
 
-**__SEE APPENDIX 1: DATA DICTIONARY__**
+**SEE APPENDIX 1: DATA DICTIONARY**
 
 ## **4.0 Information Visualizations**
 
