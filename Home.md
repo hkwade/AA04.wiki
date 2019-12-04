@@ -29,10 +29,6 @@ How do the voting statistics for Washington state compare to the voting statisti
 [Registered Voters by Age Group and Legislative District (Washington)](https://www.sos.wa.gov/elections/research/age-demographics.aspx):\
 This data set was created by the office of the Secretary of State of Washington. It was created to inform the public on the number of registered voters by age group and district. We accessed the data set on the Washington Secretary of State website. An "observation" is represented by a state district and the "variables" are the age groups. This would be considered a data sub-set because it summarizes the total number of registered voters by age and district instead of listing each voter separately. The data set only includes people that have registered to vote. A strength of this data set is that it required very little filtering. A weakness is that we could only use the data set for one explicit purpose.[1]
 
-[Reported Voting and Registration by Race, Hispanic Origin, Sex and Age Groups: November 1964 to 2018](https://www.census.gov/data/tables/time-series/demo/voting-and-registration/voting-historical-time-series.html):\
-This data set was created by the United States Census Bureau. It was created to show the 
-percent of people who voted and who registered by race, age, and sex. We accessed the data set on the census website. An "observation" is represented by a federal election year. The "variables" are the age group, each race, and each sex. There are about 300 observations in the data set. This is a summarized data table because it shows the total number of people in each category instead of each separate person. The data set only includes the total voting-age population. A strength of this data set is that it presents a lot of data for each age group. However, a weakness is that the data is formatted in such a way that it is difficult to use. We have yet to manipulate or use this data table. [2]
-
 [1980-2014 November General Election](https://www.census.gov/topics/public-sector/voting/data/tables.All.html):\
 This data set was created by the University of Florida Department of Political Science. It was created to show the percentage of eligible people who voted for every state in every general election year from 1980-2014. We accessed the data set on Ballotpedia. An "observation" is represented by an election year. There are about 935 observations (each year is observed multiple times). The "variables" are the percent who voted who were eligible, the total eligible population, and a breakdown of the total population. The data set accounts for all people that are of the voting age. The strengths of this data set are the number of observations available. It allows us to see the data before someone else has filtered it. The weakness of the data is that it very redundant. We manipulated this data by selecting only the rows that had the state name "United States". We then created a data set that only had the voter turnout for the United States during each year. [3]
 
@@ -41,10 +37,13 @@ This data set was created by the University of Florida Department of Political S
 ## **4.0 Information Visualizations**
 
 Visualization 1:\
-Our first visualization shows the voting statistics for Washington State. It specifically addresses how many people voted in Washington state. The visualization is a bar graph that shows the number of people that voted in each district, depending on the age range selected.
+Our first visualization shows the voting statistics for all of the states in America. It specifically addresses the percent of people who voted in every state, for every year. The visualization is a bar graph that shows the number of people that voted in each state, as well as the total percentage of Americans that voted. 
 
 Visualization 2:\
-Our second visualization shows the voting rate per legislative district, based on each age range in Washington state. The age ranges are "18-24","25-34", "35-44", "45-54", "55-64" and "65+"; in which a user is able to select one of these options from a drop down widget and show their specific voting statistics in Washington State per legislative district, through a bar graph. Through the use of this visualization, it displays an in depth analysis of voting statistics per age group, to show if younger generation truly are not taking advantage of their democracy in the U.S.  
+Our second visualization shows the voting rate per legislative district, based on each age range in Washington state. The age ranges are "18-24","25-34", "35-44", "45-54", "55-64" and "65+"; in which a user is able to select one of these options from a drop down widget and show their specific voting statistics in Washington State per legislative district, through a bar graph. Through the use of this visualization, it displays an in depth analysis of voting statistics per age group, to show if younger generations truly are not taking advantage of their democracy in the U.S.
+
+Visualization 3:\
+Our last visualization is a pie chart. It shows the proportion of voters by age range. One can see a pie chart for every district in Washington state. It allows us to visually compare each age range and see whether or not young adults are as involved in politics as their older peers.
 
 ## **5.0 Technical Description of Shiny Application**
 
@@ -62,8 +61,6 @@ We would like to thank Professor David Hendry for teaching us the material neede
 
 [1] https://www.sos.wa.gov/elections/research/age-demographics.aspx
 
-[2] https://www2.census.gov/programs-surveys/cps/tables/time-series/voting-historical-time-series/a1.xlsx
-
 [3] https://docs.google.com/spreadsheets/d/1or-N33CpOZYQ1UfZo0h8yGPSyz0Db-xjmZOXg3VJi-Q/edit#gid=1670431880
 
 ## **Appendix 1: Data Dictionary**
@@ -80,23 +77,6 @@ Legislative District - The district the person lives in (integer, area)\
 65 and over - People who voted are 65 years old and older (integer, number of people)\
 Unknown - People whose ages are unknown (integer, number of people)\
 Total - Total people of all age groups (integer, number of people)
-
-[2]\
-Year - Year of election (integer, year)\
-Total Voting-age Population - People who are of voting-age (integer, number of people in thousands)\
-Total percent - People that voted (double, percentage)\
-White - People who voted that are White (double, percentage)\
-White non-Hispanic - People who voted that are White and not Hispanic (double, percentage)\
-Black - People who voted that are Black (double, percentage)\
-Asian - People who voted that are Asian (double, percentage)\
-Hispanic (of any race) - People who voted that are Hispanic (double, percentage)\
-The race variables are split into two other variables:
-* Total Population - Percent of total race population (double, percentage)
-* Citizen Population - Percent of citizen race population (double, percentage)
-
-Total Population - Percent of total population that voted (double, percentage)
-* Male - Percent of male population (double, percentage)
-* Female - Percent of female population (double, percentage)
 
 [3]\
 Year - Year of election (integer, year)\
