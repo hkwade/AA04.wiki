@@ -44,7 +44,7 @@ Visualization 1:\
 Our first visualization shows the voting statistics for Washington State. It specifically addresses how many people voted in Washington state. The visualization is a bar graph that shows the number of people that voted in each district, depending on the age range selected.
 
 Visualization 2:\
-Our second visualization shows the voting statistics for Washington State. It's a bar graph that shows the voter turnout for Washington every two years from 1998 to 2014.
+Our second visualization shows the voting rate per legislative district, based on each age range in Washington state. The age ranges are "18-24","25-34", "35-44", "45-54", "55-64" and "65+"; in which a user is able to select one of these options from a drop down widget and show their specific voting statistics in Washington State per legislative district, through a bar graph. Through the use of this visualization, it displays an in depth analysis of voting statistics per age group, to show if younger generation truly are not taking advantage of their democracy in the U.S.  
 
 ## **5.0 Technical Description of Shiny Application**
 
